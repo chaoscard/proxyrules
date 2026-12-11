@@ -322,6 +322,7 @@ modules:
     动态最常访问: show
     空降助手: '#'
     空降助手策略: 🎯 Direct
+    优化CDN: '#'
   enabled: true
 - url: https://kelee.one/Tool/Loon/Lpx/Zhihu_remove_ads.lpx
   enabled: true
