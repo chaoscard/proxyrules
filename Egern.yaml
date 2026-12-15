@@ -301,11 +301,6 @@ modules:
   enabled: true
 - url: https://raw.githubusercontent.com/chaoscard/proxyrules/master/Pixiv.lpx
   enabled: true
-- url: https://raw.githubusercontent.com/chaoscard/proxyrules/master/Telegram.yaml
-  compat_arguments:
-    PROXY: Telegram
-    t.me_redirect: Telegram
-  enabled: true
 - url: https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/plugin/split/partX/XWebAds.lpx
   enabled: true
 - url: https://raw.githubusercontent.com/chaoscard/proxyrules/master/BiliBili.sgmodule

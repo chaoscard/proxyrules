@@ -109,9 +109,8 @@ https://kelee.one/Tool/Loon/Lpx/Node_detection_tool.lpx, pin=true, enabled=true
 
 http://script.hub/file/_start_/https://ddgksf2013.top/rewrite/StartUpAds.conf/_end_/StartUpAds.sgmodule?type=qx-rewrite&n=%E5%A2%A8%E9%B1%BC%E5%8E%BB%E5%BC%80%E5%B1%8F2.0+%20%E5%8E%BB%E9%99%A4APP%E5%BC%80%E5%B1%8F%E5%B9%BF%E5%91%8A&headers=User-Agent:surge&del=true&jqEnabled=true&icon=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/AdBlack.png&target=loon-plugin&category=%E5%8E%BB%E5%B9%BF%E5%91%8A, enabled=false
 https://raw.githubusercontent.com/chaoscard/proxyrules/master/Pixiv.lpx, policy=🎯 Direct, enabled=true
-https://raw.githubusercontent.com/chaoscard/proxyrules/master/Telegram.lpx, policy=Telegram, enabled=true
 https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/plugin/split/partX/XWebAds.lpx, enabled=true
-https://raw.githubusercontent.com/chaoscard/proxyrules/master/BiliBili.lpx, policy=🎯 Direct, enabled=true
+https://raw.githubusercontent.com/chaoscard/proxyrules/master/BiliBili.lpx, enabled=true
 https://kelee.one/Tool/Loon/Lpx/Zhihu_remove_ads.lpx, enabled=true
 https://kelee.one/Tool/Loon/Lpx/CoolApk_remove_ads.lpx, enabled=true
 https://raw.githubusercontent.com/VenenoSix24/Ivy-Script/main/Loon/plugin/Coolapk_Redirect.plugin, enabled=true
