@@ -1,5 +1,5 @@
 #!name=哔哩哔哩去广告
-#!desc=首页仅保留直播、推荐、热门，恢复BiliBili热搜和搜索发现
+#!desc=首页仅保留直播、推荐、热门
 #!openUrl=https://apps.apple.com/app/id736536022
 #!homepage=https://github.com/kokoryh/Sparkle/blob/master/src/script/bilibili/README.md
 #!author=kokoryh[https://github.com/kokoryh]
