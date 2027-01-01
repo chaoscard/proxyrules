@@ -357,7 +357,7 @@ modules:
   enabled: true
 - url: https://kelee.one/Tool/Loon/Lpx/BaiduNetDisk_remove_ads.lpx
   enabled: true
-- url: https://kelee.one/Tool/Loon/Lpx/Tieba_remove_ads.lpx
+- url: https://raw.githubusercontent.com/nekosayax/TiebaLite/main/Tieba.Lite.yaml
   enabled: true
 - url: https://kelee.one/Tool/Loon/Lpx/12306_remove_ads.lpx
   enabled: true
